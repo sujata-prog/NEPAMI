@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Share Your Experience - NEPAMI</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>NEPAMI</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="explore.html">Explore Our Culture</a>
+        <a href="heritage.html">Newar Heritage</a>
+        <a href="share.html" class="active">Share Your Experience</a>
+    </nav>
+    <div class="google-translate">
+        <div id="google_translate_element"></div>
+
+                <script type="text/javascript">
+                function googleTranslateElementInit() {
+                new google.translate.TranslateElement({pageLanguage: 'en'}, 'google_translate_element');
+            }
+            </script>
+
+            <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+            </div>
+    </div>
+
+
+    <main>
+        <section class="intro">
+            <h2>Share Your Experience With Us!</h2>
+            <p>Answer a few questions and drop your experience below:</p>
+        </section>
+
+        <section class="experience-form">
+            <form id="experienceForm">
+                <div class="form-group">
+                    <label>Have you visited Nepal before?</label>
+                    <div class="radio-group">
+                        <div class="radio-option">
+                            <input type="radio" id="visited-yes" name="visited" value="yes">
+                            <label for="visited-yes">Yes</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="visited-no" name="visited" value="no">
+                            <label for="visited-no">No</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Would you recommend visiting Newar communities?</label>
+                    <div class="radio-group">
+                        <div class="radio-option">
+                            <input type="radio" id="recommend-yes" name="recommend" value="yes">
+                            <label for="recommend-yes">Yes</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="recommend-no" name="recommend" value="no">
+                            <label for="recommend-no">No</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Was the cultural information helpful?</label>
+                    <div class="radio-group">
+                        <div class="radio-option">
+                            <input type="radio" id="helpful-yes" name="helpful" value="yes">
+                            <label for="helpful-yes">Yes</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="helpful-no" name="helpful" value="no">
+                            <label for="helpful-no">No</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="experience">Share your experience and comments:</label>
+                    <textarea id="experience" name="experience" placeholder="Tell us about your visit, what you enjoyed, any suggestions..." required></textarea>
+                </div>
+
+                <h3>Any travel tips you want to share can be dropped below</h3>
+
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="country">Country:</label>
+                    <input type="text" id="country" name="country" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="duration">Duration of visit:</label>
+                    <input type="text" id="duration" name="duration" placeholder="e.g., 5 days, 2 weeks">
+                </div>
+
+                <div class="form-group">
+                    <label for="tips">Your tip:</label>
+                    <textarea id="tips" name="tips" placeholder="Practical advice for other travelers..."></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Share Your Experience</button>
+            </form>
+        </section>
+
+        <div class="nav-links">
+            <a href="heritage.html" class="nav-button">← Newar Heritage</a>
+            <a href="index.html" class="nav-button">Home →</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 NEPAMI - My People, My Identity</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
